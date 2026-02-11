@@ -1,0 +1,50 @@
+.header {
+  width: 316px;
+  height: 1300px;
+  color: white;
+  background-color: #1D1D1D;
+}
+
+.he-div {
+  display: flex;
+  width: 316px;
+  height: 104px;
+  gap: 10px;
+  padding-top: 32px;
+  padding-left: 26.5px;
+}
+
+.he-div img {
+  width: 40px;
+  height: 40px;
+}
+
+.he-div h2 {
+  font-size: 28px;
+  margin-top: 4px;
+  color: #FF6726;
+}
+
+.header ul {
+  width: 316px;
+  height: 690px;
+  margin-top: 24px;
+}
+
+.header li {
+  width: 316px;
+  height: 90px;
+  font-size: 20px;
+  margin-top: 20px;
+  padding-top: 30px;
+  padding-left: 44px;
+}
+
+.he-li {
+  background-color: #FF6726;
+}
+
+.he-a {
+  font-size: 30px;
+  margin-right: 24px;
+}
